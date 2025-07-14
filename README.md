@@ -18,6 +18,9 @@ Your JSON input should contain:
 }
 ```
 
+Examples can be found in `static/inputs`.
+
+
 ## Configuration
 
 Edit `system/config.yaml` to customize:
