@@ -1,0 +1,36 @@
+langchain:
+  llm:
+    provider: "openai"  # Only OpenAI support
+    model: "gpt-4o-mini"
+    temperature: 0.1
+    max_tokens: 1000
+    timeout: 30
+  
+  prompt:
+    template_path: "prompts/marking_prompt.txt"
+    input_variables: ["grade", "subject", "question", "total_score", "grading_guidelines", "template_answer", "student_answer"]
+  
+  chain:
+    type: "llm_chain"
+    output_parser: "json"
+    verbose: false
+
+marking:
+  min_confidence: 0.0
+  max_confidence: 1.0
+  require_bilingual: true
+  
+validation:
+  strict_score_bounds: true
+  require_rationale: true
+  
+output:
+  format: "json"
+  include_metadata: true
+  
+retry:
+  max_attempts: 3
+
+logging:
+  level: "INFO"
+  file: "grader.log"

@@ -1,0 +1,9 @@
+{
+  "grade": "9",
+  "subject": "Toán học",
+  "question": "Giải phương trình bậc hai x² - 5x + 6 = 0 bằng phương pháp nhân tử hóa và công thức nghiệm. So sánh hai phương pháp và nêu ưu, nhược điểm của từng phương pháp.",
+  "total_score": 8,
+  "grading_guidelines": "Làm đúng phần đầu được điểm tốt. Phải tính delta. Tìm được nghiệm là quan trọng nhất. Nhân tử hóa cũng phải làm. So sánh hai cách giải thì viết được ít nhất 2-3 ý kiến. Trình bày rõ ràng, sạch sẽ cũng quan trọng. Nếu sai nhiều chỗ thì trừ điểm.",
+  "template_answer": "Phương pháp nhân tử hóa: x² - 5x + 6 = 0, phân tích thành (x-2)(x-3) = 0, suy ra x = 2 hoặc x = 3. Phương pháp công thức: Δ = 25 - 24 = 1 > 0, x₁ = (5+1)/2 = 3, x₂ = (5-1)/2 = 2. So sánh: Nhân tử hóa nhanh nhưng khó áp dụng với mọi phương trình. Công thức nghiệm luôn áp dụng được nhưng tính toán phức tạp hơn.",
+  "student_answer": "Giải bằng nhân tử hóa:\nx² - 5x + 6 = 0\nTa cần tìm hai số có tích là 6 và tổng là -5\nĐó là -2 và -3\nNên x² - 5x + 6 = (x - 2)(x - 3) = 0\nVậy x = 2 hoặc x = 3\n\nGiải bằng công thức nghiệm:\na = 1, b = -5, c = 6\nΔ = b² - 4ac = (-5)² - 4.1.6 = 25 - 24 = 1\nVì Δ > 0 nên phương trình có 2 nghiệm phân biệt\nx₁ = (5 + √1)/2 = 6/2 = 3\nx₂ = (5 - √1)/2 = 4/2 = 2\n\nSo sánh:\n- Phương pháp nhân tử hóa: nhanh, đơn giản nhưng chỉ áp dụng được với một số phương trình đặc biệt\n- Công thức nghiệm: luôn áp dụng được cho mọi phương trình bậc hai nhưng tính toán nhiều hơn"
+}
