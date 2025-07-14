@@ -16,6 +16,7 @@ from .marking_validation import (
 from .retry_utils import create_retry_wrapper
 
 
+
 def load_configuration(config_path: str = "src/system/config.yaml") -> Dict[str, Any]:
     """
     Load system configuration

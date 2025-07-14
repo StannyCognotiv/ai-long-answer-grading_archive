@@ -5,6 +5,7 @@ from typing import Dict, Any, List, Optional
 from .retry_utils import simple_retry
 
 
+
 def validate_input_data(input_json: Dict[str, Any]) -> Dict[str, Any]:
     """
     Validate input data structure and required fields

@@ -8,6 +8,7 @@ from functools import wraps
 logger = logging.getLogger(__name__)
 
 
+
 def simple_retry(max_attempts: int = 3):
     """
     Simple retry decorator for probabilistic failures
