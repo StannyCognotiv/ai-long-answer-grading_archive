@@ -31,7 +31,5 @@ Edit `system/config.yaml` to customize:
 
 - Ensure OpenAI API keys are properly configured before running
 - The system uses LangChain for structured LLM interactions
-- Confidence levels are now numeric (0.0-1.0) for better precision
+- The system use custom parser with trailing comma removal due to less performant model used
 - Pydantic models ensure type safety and data validation
-- Human review flags are included for edge cases
-- All outputs include confidence levels and bilingual rationales
