@@ -2,4 +2,7 @@ langchain==0.3.25
 langchain-openai==0.3.22
 langchain-core==0.3.65
 python-dotenv==1.1.0
-pyyaml==5.4.1
+pyyaml==6.0.2
+fastapi==0.116.1
+pydantic==2.11.7
+uvicorn==0.35.0
